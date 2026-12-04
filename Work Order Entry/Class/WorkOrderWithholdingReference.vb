@@ -50,11 +50,7 @@ Public NotInheritable Class WorkOrderWithholdingReference
                                             paymentType As String, orderTotal As Decimal) As String
         ' Filter rounded reference amounts only; calculation and saved totals stay unchanged.
         Dim nonzeroRates = rates.Where(Function(rate) summary.Amount(rate) <> 0D).ToList()
-        Dim payment = If(paymentType, "").Trim().ToUpperInvariant()
-        Select Case payment
-            Case "DEBIT CARD" : payment = "DEBIT"
-            Case "CREDIT CARD" : payment = "CREDIT"
-        End Select
+        Dim payment = NormalizePayment(paymentType)
         Dim amounts As New List(Of String)()
         For Each rate As Integer In nonzeroRates
             Dim label = "WTax " & rate.ToString(CultureInfo.InvariantCulture) & "%"
@@ -64,14 +60,37 @@ Public NotInheritable Class WorkOrderWithholdingReference
         If nonzeroRates.Count > 0 Then
             Dim withholding = nonzeroRates.Sum(Function(rate) summary.Amount(rate))
             amounts.Add("Total WTax: " & withholding.ToString("N2"))
-            If {"CASH", "CHARGE", "DEBIT", "CREDIT"}.Contains(payment) Then
-                Dim net = orderTotal - withholding
-                Dim paymentLabel = CultureInfo.InvariantCulture.TextInfo.ToTitleCase(payment.ToLowerInvariant())
-                amounts.Add("Est. " & paymentLabel & " Due: " & net.ToString("N2"))
-            End If
+            Dim due = EstimatedDue(summary, rates, paymentType, orderTotal)
+            If due <> "" Then amounts.Add(due)
         End If
         If summary.ReviewLines > 0 Then amounts.Add(summary.ReviewMessage())
         Return String.Join(Environment.NewLine, amounts)
+    End Function
+
+    Private Shared Function NormalizePayment(paymentType As String) As String
+        Dim payment = If(paymentType, "").Trim().ToUpperInvariant()
+        Select Case payment
+            Case "DEBIT CARD" : Return "DEBIT"
+            Case "CREDIT CARD" : Return "CREDIT"
+        End Select
+        Return payment
+    End Function
+
+    ' Shared by the print and the Work Order screen so both show the same
+    ' "Est. <Payment> Due" text. Empty when no nonzero rate or other payment.
+    Public Shared Function EstimatedDue(summary As ItemWithholdingSummary, rates As IEnumerable(Of Integer),
+                                        paymentType As String, orderTotal As Decimal,
+                                        Optional showWithoutPayment As Boolean = False) As String
+        Dim payment = NormalizePayment(paymentType)
+        Dim known = {"CASH", "CHARGE", "DEBIT", "CREDIT"}.Contains(payment)
+        ' The print keeps its rule; the screen may show a generic "Est. Due".
+        If Not known AndAlso Not showWithoutPayment Then Return ""
+        Dim nonzeroRates = rates.Where(Function(rate) summary.Amount(rate) <> 0D).ToList()
+        If nonzeroRates.Count = 0 Then Return ""
+        Dim net = orderTotal - nonzeroRates.Sum(Function(rate) summary.Amount(rate))
+        If Not known Then Return "Est. Due: " & net.ToString("N2")
+        Dim paymentLabel = CultureInfo.InvariantCulture.TextInfo.ToTitleCase(payment.ToLowerInvariant())
+        Return "Est. " & paymentLabel & " Due: " & net.ToString("N2")
     End Function
 
     Public Shared Function Load(dbx As ItemLookUpDataContext, orderID As Integer,

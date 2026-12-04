@@ -72,8 +72,8 @@ Partial Public Class frmItemLookUp
     End Function
 
     Private Sub WithholdingInputsChanged(sender As Object, e As EventArgs) _
-        Handles txtCustomer.TextChanged, txtSub.TextChanged,
-                chkWorkOrder.CheckedChanged, chkQuote.CheckedChanged, MyBase.Shown
+        Handles txtCustomer.TextChanged, txtSub.TextChanged, txtTotal.TextChanged,
+                cboPayment.TextChanged, chkWorkOrder.CheckedChanged, chkQuote.CheckedChanged, MyBase.Shown
         ' Avoid database work during InitializeComponent or Designer construction.
         If Not IsHandleCreated Then Return
         UpdateWithholdingSuggestions()
@@ -151,6 +151,16 @@ Partial Public Class frmItemLookUp
                     labels(index).Text & Environment.NewLine & "Matching VAT-exclusive base: " & suggestion.Bases(rates(index)).ToString("N2") &
                     Environment.NewLine & "Suggestion only. Enter the applicable tender in RMS.")
             Next
+            ' Same text as the printed reference; order totals are not changed.
+            Dim orderTotal As Decimal
+            Dim due = ""
+            If Decimal.TryParse(txtTotal.Text, NumberStyles.Number, CultureInfo.CurrentCulture, orderTotal) Then
+                due = WorkOrderWithholdingReference.EstimatedDue(suggestion, withholdingRates, cboPayment.Text, orderTotal, True)
+            End If
+            lblWithholdingDue.Text = due
+            lblWithholdingDue.Visible = due <> ""
+            withholdingToolTip.SetToolTip(lblWithholdingDue,
+                If(due = "", "", due & Environment.NewLine & "Order Total less suggested W/Tax. Reference only; enter the applicable tender in RMS."))
             ' Pack applicable rates first; hidden labels must not leave empty slots.
             withholdingLayout.SuspendLayout()
             Try

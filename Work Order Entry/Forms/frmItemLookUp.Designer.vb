@@ -23,33 +23,31 @@ Partial Class frmItemLookUp
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
-        Dim SelectedPriceStyle As New System.Windows.Forms.DataGridViewCellStyle()
-        Dim SelectedCostStyle As New System.Windows.Forms.DataGridViewCellStyle()
-        Dim SelectedDescriptionStyle As New System.Windows.Forms.DataGridViewCellStyle()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(frmItemLookUp))
-        Dim DataGridViewCellStyle1 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle2 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle12 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle13 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle14 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle3 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle4 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle5 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle6 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle7 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle8 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle9 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle10 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle11 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle15 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle16 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle17 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle18 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle19 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle20 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle21 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle22 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
-        Dim DataGridViewCellStyle23 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle73 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle74 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle84 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle85 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle86 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle75 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle76 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle77 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle78 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle79 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle80 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle81 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle82 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle83 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle87 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle88 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle95 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle96 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle89 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle90 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle91 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle92 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle93 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
+        Dim DataGridViewCellStyle94 As System.Windows.Forms.DataGridViewCellStyle = New System.Windows.Forms.DataGridViewCellStyle()
         Me.ofdImport = New System.Windows.Forms.OpenFileDialog()
         Me.txtRemarks = New System.Windows.Forms.TextBox()
         Me.lblRemarks = New System.Windows.Forms.Label()
@@ -105,6 +103,7 @@ Partial Class frmItemLookUp
         Me.lblWithholding5 = New System.Windows.Forms.Label()
         Me.lblWithholding15 = New System.Windows.Forms.Label()
         Me.lblWithholdingBasis = New System.Windows.Forms.Label()
+        Me.lblWithholdingDue = New System.Windows.Forms.Label()
         Me.chkBoxQtoWo = New System.Windows.Forms.CheckBox()
         Me.GroupBox3 = New System.Windows.Forms.GroupBox()
         Me.txtVat = New System.Windows.Forms.TextBox()
@@ -162,28 +161,28 @@ Partial Class frmItemLookUp
         Me.pnl2TextSearch = New System.Windows.Forms.Panel()
         Me.panelSelectItem = New System.Windows.Forms.Panel()
         Me.gridSelectItem = New System.Windows.Forms.DataGridView()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.GroupBox1 = New System.Windows.Forms.GroupBox()
-        Me.Price = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.Cost = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        Me.Description = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.ItemCode = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.ItemName = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.QTY = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.Price = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.DISC = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.TOTAL = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.LessV = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.VSales = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.DiscP = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.Cost = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.Taxable = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.ItemID = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.FullPrice = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.Description = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.Extended = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.DiscAmount = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.OrderEntryID = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.chkPickLoc = New System.Windows.Forms.DataGridViewCheckBoxColumn()
         Me.CustPrep = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.LASTPURCHASEDPRICE = New System.Windows.Forms.DataGridViewTextBoxColumn()
+        Me.Label4 = New System.Windows.Forms.Label()
+        Me.GroupBox1 = New System.Windows.Forms.GroupBox()
         Me.Update_Timer = New System.Windows.Forms.Timer(Me.components)
         Me.Check_errors = New System.Windows.Forms.Timer(Me.components)
         Me.Timer1 = New System.Windows.Forms.Timer(Me.components)
@@ -883,6 +882,7 @@ Partial Class frmItemLookUp
         Me.withholdingLayout.Controls.Add(Me.lblWithholding5, 2, 0)
         Me.withholdingLayout.Controls.Add(Me.lblWithholding15, 3, 0)
         Me.withholdingLayout.Controls.Add(Me.lblWithholdingBasis, 0, 1)
+        Me.withholdingLayout.Controls.Add(Me.lblWithholdingDue, 2, 1)
         Me.withholdingLayout.Dock = System.Windows.Forms.DockStyle.Fill
         Me.withholdingLayout.Location = New System.Drawing.Point(3, 19)
         Me.withholdingLayout.Name = "withholdingLayout"
@@ -947,17 +947,30 @@ Partial Class frmItemLookUp
         'lblWithholdingBasis
         '
         Me.lblWithholdingBasis.AutoEllipsis = True
-        Me.withholdingLayout.SetColumnSpan(Me.lblWithholdingBasis, 4)
+        Me.withholdingLayout.SetColumnSpan(Me.lblWithholdingBasis, 2)
         Me.lblWithholdingBasis.Dock = System.Windows.Forms.DockStyle.Fill
         Me.lblWithholdingBasis.Font = New System.Drawing.Font("Tahoma", 9.0!)
         Me.lblWithholdingBasis.ForeColor = System.Drawing.Color.FromArgb(CType(CType(55, Byte), Integer), CType(CType(65, Byte), Integer), CType(CType(75, Byte), Integer))
         Me.lblWithholdingBasis.Location = New System.Drawing.Point(3, 39)
         Me.lblWithholdingBasis.Name = "lblWithholdingBasis"
         Me.lblWithholdingBasis.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
-        Me.lblWithholdingBasis.Size = New System.Drawing.Size(1162, 25)
+        Me.lblWithholdingBasis.Size = New System.Drawing.Size(578, 25)
         Me.lblWithholdingBasis.TabIndex = 4
         Me.lblWithholdingBasis.Text = "VAT-exclusive: 0.00"
         Me.lblWithholdingBasis.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        '
+        'lblWithholdingDue
+        '
+        Me.lblWithholdingDue.AutoEllipsis = True
+        Me.withholdingLayout.SetColumnSpan(Me.lblWithholdingDue, 2)
+        Me.lblWithholdingDue.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.lblWithholdingDue.Font = New System.Drawing.Font("Tahoma", 11.25!, System.Drawing.FontStyle.Bold)
+        Me.lblWithholdingDue.Location = New System.Drawing.Point(587, 39)
+        Me.lblWithholdingDue.Name = "lblWithholdingDue"
+        Me.lblWithholdingDue.Padding = New System.Windows.Forms.Padding(0, 0, 6, 0)
+        Me.lblWithholdingDue.Size = New System.Drawing.Size(578, 25)
+        Me.lblWithholdingDue.TabIndex = 5
+        Me.lblWithholdingDue.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'chkBoxQtoWo
         '
@@ -1118,30 +1131,30 @@ Partial Class frmItemLookUp
         Me.gridItem.AllowUserToDeleteRows = False
         Me.gridItem.AllowUserToOrderColumns = True
         Me.gridItem.AllowUserToResizeRows = False
-        DataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(CType(CType(246, Byte), Integer), CType(CType(248, Byte), Integer), CType(CType(251, Byte), Integer))
-        Me.gridItem.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle1
+        DataGridViewCellStyle73.BackColor = System.Drawing.Color.FromArgb(CType(CType(246, Byte), Integer), CType(CType(248, Byte), Integer), CType(CType(251, Byte), Integer))
+        Me.gridItem.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle73
         Me.gridItem.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight
-        DataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(CType(CType(232, Byte), Integer), CType(CType(237, Byte), Integer), CType(CType(244, Byte), Integer))
-        DataGridViewCellStyle2.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
-        DataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
-        DataGridViewCellStyle2.Padding = New System.Windows.Forms.Padding(6, 4, 6, 4)
-        DataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(232, Byte), Integer), CType(CType(237, Byte), Integer), CType(CType(244, Byte), Integer))
-        DataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
-        DataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
-        Me.gridItem.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle2
+        DataGridViewCellStyle74.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle74.BackColor = System.Drawing.Color.FromArgb(CType(CType(232, Byte), Integer), CType(CType(237, Byte), Integer), CType(CType(244, Byte), Integer))
+        DataGridViewCellStyle74.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
+        DataGridViewCellStyle74.ForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
+        DataGridViewCellStyle74.Padding = New System.Windows.Forms.Padding(6, 4, 6, 4)
+        DataGridViewCellStyle74.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(232, Byte), Integer), CType(CType(237, Byte), Integer), CType(CType(244, Byte), Integer))
+        DataGridViewCellStyle74.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
+        DataGridViewCellStyle74.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.gridItem.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle74
         Me.gridItem.ColumnHeadersHeight = 34
         Me.gridItem.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing
         Me.gridItem.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.ItemLookupCode, Me.lookupDESCRIPTION, Me.lookupPRICE, Me.lookupCOST, Me.AVAILABLE, Me.ParentQuantity, Me.TaxID, Me.SubDescription2, Me.lookupPRICE1, Me.ID, Me.DESCRIPTION1, Me.ExtendedDescription, Me.ItemType, Me.Inactive, Me.ITEMDES, Me.SKULEVEL, Me.FULLDESC, Me.Quantity, Me.QuantityCommitted})
-        DataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle12.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
-        DataGridViewCellStyle12.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
-        DataGridViewCellStyle12.ForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
-        DataGridViewCellStyle12.Padding = New System.Windows.Forms.Padding(6, 3, 6, 3)
-        DataGridViewCellStyle12.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(37, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(160, Byte), Integer))
-        DataGridViewCellStyle12.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
-        DataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
-        Me.gridItem.DefaultCellStyle = DataGridViewCellStyle12
+        DataGridViewCellStyle84.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle84.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle84.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
+        DataGridViewCellStyle84.ForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
+        DataGridViewCellStyle84.Padding = New System.Windows.Forms.Padding(6, 3, 6, 3)
+        DataGridViewCellStyle84.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(37, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(160, Byte), Integer))
+        DataGridViewCellStyle84.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle84.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.gridItem.DefaultCellStyle = DataGridViewCellStyle84
         Me.gridItem.Dock = System.Windows.Forms.DockStyle.Fill
         Me.gridItem.EnableHeadersVisualStyles = False
         Me.gridItem.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
@@ -1150,17 +1163,17 @@ Partial Class frmItemLookUp
         Me.gridItem.MultiSelect = False
         Me.gridItem.Name = "gridItem"
         Me.gridItem.ReadOnly = True
-        DataGridViewCellStyle13.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle13.BackColor = System.Drawing.SystemColors.Control
-        DataGridViewCellStyle13.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Bold)
-        DataGridViewCellStyle13.ForeColor = System.Drawing.SystemColors.WindowText
-        DataGridViewCellStyle13.SelectionBackColor = System.Drawing.SystemColors.Highlight
-        DataGridViewCellStyle13.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle13.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.gridItem.RowHeadersDefaultCellStyle = DataGridViewCellStyle13
+        DataGridViewCellStyle85.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle85.BackColor = System.Drawing.SystemColors.Control
+        DataGridViewCellStyle85.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Bold)
+        DataGridViewCellStyle85.ForeColor = System.Drawing.SystemColors.WindowText
+        DataGridViewCellStyle85.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle85.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle85.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.gridItem.RowHeadersDefaultCellStyle = DataGridViewCellStyle85
         Me.gridItem.RowHeadersWidth = 51
-        DataGridViewCellStyle14.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.gridItem.RowsDefaultCellStyle = DataGridViewCellStyle14
+        DataGridViewCellStyle86.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.gridItem.RowsDefaultCellStyle = DataGridViewCellStyle86
         Me.gridItem.RowTemplate.DefaultCellStyle.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
         Me.gridItem.RowTemplate.Height = 44
         Me.gridItem.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect
@@ -1171,49 +1184,49 @@ Partial Class frmItemLookUp
         'ItemLookupCode
         '
         Me.ItemLookupCode.DataPropertyName = "ItemLookupCode"
-        DataGridViewCellStyle3.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.ItemLookupCode.DefaultCellStyle = DataGridViewCellStyle3
+        DataGridViewCellStyle75.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.ItemLookupCode.DefaultCellStyle = DataGridViewCellStyle75
         Me.ItemLookupCode.Frozen = True
         Me.ItemLookupCode.HeaderText = "ITEM CODE"
         Me.ItemLookupCode.Name = "ItemLookupCode"
         Me.ItemLookupCode.ReadOnly = True
         Me.ItemLookupCode.Width = 120
         '
-        'DESCRIPTION
+        'lookupDESCRIPTION
         '
         Me.lookupDESCRIPTION.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
         Me.lookupDESCRIPTION.DataPropertyName = "DESCRIPTION"
-        DataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle4.Padding = New System.Windows.Forms.Padding(6, 4, 6, 4)
-        DataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.lookupDESCRIPTION.DefaultCellStyle = DataGridViewCellStyle4
+        DataGridViewCellStyle76.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle76.Padding = New System.Windows.Forms.Padding(6, 4, 6, 4)
+        DataGridViewCellStyle76.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.lookupDESCRIPTION.DefaultCellStyle = DataGridViewCellStyle76
         Me.lookupDESCRIPTION.FillWeight = 1.0!
         Me.lookupDESCRIPTION.HeaderText = "ITEM NAME"
         Me.lookupDESCRIPTION.MinimumWidth = 320
-        Me.lookupDESCRIPTION.Name = "DESCRIPTION"
+        Me.lookupDESCRIPTION.Name = "lookupDESCRIPTION"
         Me.lookupDESCRIPTION.ReadOnly = True
         '
-        'PRICE
+        'lookupPRICE
         '
         Me.lookupPRICE.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
         Me.lookupPRICE.DataPropertyName = "PRICE"
-        DataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        DataGridViewCellStyle5.Format = "C"
-        Me.lookupPRICE.DefaultCellStyle = DataGridViewCellStyle5
+        DataGridViewCellStyle77.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        DataGridViewCellStyle77.Format = "C"
+        Me.lookupPRICE.DefaultCellStyle = DataGridViewCellStyle77
         Me.lookupPRICE.HeaderText = "ITEM PRICE"
         Me.lookupPRICE.MinimumWidth = 108
-        Me.lookupPRICE.Name = "PRICE"
+        Me.lookupPRICE.Name = "lookupPRICE"
         Me.lookupPRICE.ReadOnly = True
         Me.lookupPRICE.Width = 131
         '
-        'COST
+        'lookupCOST
         '
         Me.lookupCOST.DataPropertyName = "COST"
-        DataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        DataGridViewCellStyle6.Format = "N2"
-        Me.lookupCOST.DefaultCellStyle = DataGridViewCellStyle6
+        DataGridViewCellStyle78.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        DataGridViewCellStyle78.Format = "N2"
+        Me.lookupCOST.DefaultCellStyle = DataGridViewCellStyle78
         Me.lookupCOST.HeaderText = "COST"
-        Me.lookupCOST.Name = "COST"
+        Me.lookupCOST.Name = "lookupCOST"
         Me.lookupCOST.ReadOnly = True
         Me.lookupCOST.Visible = False
         '
@@ -1221,9 +1234,9 @@ Partial Class frmItemLookUp
         '
         Me.AVAILABLE.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
         Me.AVAILABLE.DataPropertyName = "AVAILABLE"
-        DataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        DataGridViewCellStyle7.Format = "#,0.###############"
-        Me.AVAILABLE.DefaultCellStyle = DataGridViewCellStyle7
+        DataGridViewCellStyle79.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        DataGridViewCellStyle79.Format = "#,0.###############"
+        Me.AVAILABLE.DefaultCellStyle = DataGridViewCellStyle79
         Me.AVAILABLE.HeaderText = "AVAIL QTY"
         Me.AVAILABLE.MinimumWidth = 96
         Me.AVAILABLE.Name = "AVAILABLE"
@@ -1233,8 +1246,8 @@ Partial Class frmItemLookUp
         'ParentQuantity
         '
         Me.ParentQuantity.DataPropertyName = "ParentQuantity"
-        DataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        Me.ParentQuantity.DefaultCellStyle = DataGridViewCellStyle8
+        DataGridViewCellStyle80.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        Me.ParentQuantity.DefaultCellStyle = DataGridViewCellStyle80
         Me.ParentQuantity.HeaderText = "CHILD QTY"
         Me.ParentQuantity.Name = "ParentQuantity"
         Me.ParentQuantity.ReadOnly = True
@@ -1252,8 +1265,8 @@ Partial Class frmItemLookUp
         'SubDescription2
         '
         Me.SubDescription2.DataPropertyName = "SubDescription2"
-        DataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        Me.SubDescription2.DefaultCellStyle = DataGridViewCellStyle9
+        DataGridViewCellStyle81.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        Me.SubDescription2.DefaultCellStyle = DataGridViewCellStyle81
         Me.SubDescription2.HeaderText = "SKU LEVEL"
         Me.SubDescription2.Name = "SubDescription2"
         Me.SubDescription2.ReadOnly = True
@@ -1336,8 +1349,8 @@ Partial Class frmItemLookUp
         '
         Me.Quantity.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
         Me.Quantity.DataPropertyName = "Quantity"
-        DataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        Me.Quantity.DefaultCellStyle = DataGridViewCellStyle10
+        DataGridViewCellStyle82.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        Me.Quantity.DefaultCellStyle = DataGridViewCellStyle82
         Me.Quantity.HeaderText = "SOH"
         Me.Quantity.MinimumWidth = 110
         Me.Quantity.Name = "Quantity"
@@ -1348,8 +1361,8 @@ Partial Class frmItemLookUp
         '
         Me.QuantityCommitted.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
         Me.QuantityCommitted.DataPropertyName = "QuantityCommitted"
-        DataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        Me.QuantityCommitted.DefaultCellStyle = DataGridViewCellStyle11
+        DataGridViewCellStyle83.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        Me.QuantityCommitted.DefaultCellStyle = DataGridViewCellStyle83
         Me.QuantityCommitted.HeaderText = "QTY COM"
         Me.QuantityCommitted.MinimumWidth = 94
         Me.QuantityCommitted.Name = "QuantityCommitted"
@@ -1645,51 +1658,242 @@ Partial Class frmItemLookUp
         Me.gridSelectItem.AllowUserToAddRows = False
         Me.gridSelectItem.AllowUserToDeleteRows = False
         Me.gridSelectItem.AllowUserToOrderColumns = True
-        DataGridViewCellStyle15.BackColor = System.Drawing.Color.FromArgb(CType(CType(246, Byte), Integer), CType(CType(248, Byte), Integer), CType(CType(251, Byte), Integer))
-        Me.gridSelectItem.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle15
+        DataGridViewCellStyle87.BackColor = System.Drawing.Color.FromArgb(CType(CType(246, Byte), Integer), CType(CType(248, Byte), Integer), CType(CType(251, Byte), Integer))
+        Me.gridSelectItem.AlternatingRowsDefaultCellStyle = DataGridViewCellStyle87
         Me.gridSelectItem.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill
         Me.gridSelectItem.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight
-        DataGridViewCellStyle16.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle16.BackColor = System.Drawing.Color.FromArgb(CType(CType(232, Byte), Integer), CType(CType(237, Byte), Integer), CType(CType(244, Byte), Integer))
-        DataGridViewCellStyle16.Font = New System.Drawing.Font("Tahoma", 10.0!)
-        DataGridViewCellStyle16.ForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
-        DataGridViewCellStyle16.Padding = New System.Windows.Forms.Padding(6, 4, 6, 4)
-        DataGridViewCellStyle16.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(232, Byte), Integer), CType(CType(237, Byte), Integer), CType(CType(244, Byte), Integer))
-        DataGridViewCellStyle16.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
-        DataGridViewCellStyle16.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
-        Me.gridSelectItem.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle16
-        Me.gridSelectItem.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.ItemCode, Me.ItemName, Me.QTY, Me.Price, Me.DISC, Me.TOTAL, Me.LessV, Me.VSales, Me.DiscP, Me.Cost, Me.Taxable, Me.ItemID, Me.FullPrice, Me.Description, Me.Extended, Me.DiscAmount, Me.OrderEntryID, Me.chkPickLoc, Me.CustPrep, Me.LASTPURCHASEDPRICE})
+        DataGridViewCellStyle88.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle88.BackColor = System.Drawing.Color.FromArgb(CType(CType(232, Byte), Integer), CType(CType(237, Byte), Integer), CType(CType(244, Byte), Integer))
+        DataGridViewCellStyle88.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        DataGridViewCellStyle88.ForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
+        DataGridViewCellStyle88.Padding = New System.Windows.Forms.Padding(6, 4, 6, 4)
+        DataGridViewCellStyle88.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(232, Byte), Integer), CType(CType(237, Byte), Integer), CType(CType(244, Byte), Integer))
+        DataGridViewCellStyle88.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
+        DataGridViewCellStyle88.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.gridSelectItem.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle88
         Me.gridSelectItem.ColumnHeadersHeight = 34
         Me.gridSelectItem.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing
-        DataGridViewCellStyle17.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle17.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
-        DataGridViewCellStyle17.Font = New System.Drawing.Font("Tahoma", 10.0!)
-        DataGridViewCellStyle17.ForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
-        DataGridViewCellStyle17.Padding = New System.Windows.Forms.Padding(6, 3, 6, 3)
-        DataGridViewCellStyle17.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(37, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(160, Byte), Integer))
-        DataGridViewCellStyle17.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
-        DataGridViewCellStyle17.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
-        Me.gridSelectItem.DefaultCellStyle = DataGridViewCellStyle17
+        Me.gridSelectItem.Columns.AddRange(New System.Windows.Forms.DataGridViewColumn() {Me.ItemCode, Me.ItemName, Me.QTY, Me.Price, Me.DISC, Me.TOTAL, Me.LessV, Me.VSales, Me.DiscP, Me.Cost, Me.Taxable, Me.ItemID, Me.FullPrice, Me.Description, Me.Extended, Me.DiscAmount, Me.OrderEntryID, Me.chkPickLoc, Me.CustPrep, Me.LASTPURCHASEDPRICE})
+        DataGridViewCellStyle95.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle95.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle95.Font = New System.Drawing.Font("Tahoma", 10.0!)
+        DataGridViewCellStyle95.ForeColor = System.Drawing.Color.FromArgb(CType(CType(31, Byte), Integer), CType(CType(41, Byte), Integer), CType(CType(55, Byte), Integer))
+        DataGridViewCellStyle95.Padding = New System.Windows.Forms.Padding(6, 3, 6, 3)
+        DataGridViewCellStyle95.SelectionBackColor = System.Drawing.Color.FromArgb(CType(CType(37, Byte), Integer), CType(CType(99, Byte), Integer), CType(CType(160, Byte), Integer))
+        DataGridViewCellStyle95.SelectionForeColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
+        DataGridViewCellStyle95.WrapMode = System.Windows.Forms.DataGridViewTriState.[False]
+        Me.gridSelectItem.DefaultCellStyle = DataGridViewCellStyle95
         Me.gridSelectItem.Dock = System.Windows.Forms.DockStyle.Fill
         Me.gridSelectItem.EnableHeadersVisualStyles = False
         Me.gridSelectItem.Font = New System.Drawing.Font("Tahoma", 10.0!)
         Me.gridSelectItem.GridColor = System.Drawing.Color.FromArgb(CType(CType(218, Byte), Integer), CType(CType(224, Byte), Integer), CType(CType(232, Byte), Integer))
         Me.gridSelectItem.Location = New System.Drawing.Point(10, 29)
         Me.gridSelectItem.Name = "gridSelectItem"
-        DataGridViewCellStyle18.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
-        DataGridViewCellStyle18.BackColor = System.Drawing.SystemColors.Control
-        DataGridViewCellStyle18.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Bold)
-        DataGridViewCellStyle18.ForeColor = System.Drawing.SystemColors.WindowText
-        DataGridViewCellStyle18.SelectionBackColor = System.Drawing.SystemColors.Highlight
-        DataGridViewCellStyle18.SelectionForeColor = System.Drawing.SystemColors.HighlightText
-        DataGridViewCellStyle18.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.gridSelectItem.RowHeadersDefaultCellStyle = DataGridViewCellStyle18
+        DataGridViewCellStyle96.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft
+        DataGridViewCellStyle96.BackColor = System.Drawing.SystemColors.Control
+        DataGridViewCellStyle96.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Bold)
+        DataGridViewCellStyle96.ForeColor = System.Drawing.SystemColors.WindowText
+        DataGridViewCellStyle96.SelectionBackColor = System.Drawing.SystemColors.Highlight
+        DataGridViewCellStyle96.SelectionForeColor = System.Drawing.SystemColors.HighlightText
+        DataGridViewCellStyle96.WrapMode = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.gridSelectItem.RowHeadersDefaultCellStyle = DataGridViewCellStyle96
         Me.gridSelectItem.RowHeadersWidth = 51
         Me.gridSelectItem.RowTemplate.Height = 30
         Me.gridSelectItem.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.CellSelect
         Me.gridSelectItem.Size = New System.Drawing.Size(1168, 180)
         Me.gridSelectItem.TabIndex = 15
         Me.gridSelectItem.TabStop = False
+        '
+        'ItemCode
+        '
+        Me.ItemCode.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None
+        DataGridViewCellStyle89.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
+        Me.ItemCode.DefaultCellStyle = DataGridViewCellStyle89
+        Me.ItemCode.HeaderText = "ITEM CODE"
+        Me.ItemCode.MinimumWidth = 6
+        Me.ItemCode.Name = "ItemCode"
+        Me.ItemCode.ReadOnly = True
+        Me.ItemCode.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.ItemCode.Width = 110
+        '
+        'ItemName
+        '
+        Me.ItemName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
+        Me.ItemName.HeaderText = "ITEM NAME"
+        Me.ItemName.MinimumWidth = 220
+        Me.ItemName.Name = "ItemName"
+        Me.ItemName.ReadOnly = True
+        Me.ItemName.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        '
+        'QTY
+        '
+        Me.QTY.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
+        DataGridViewCellStyle90.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        DataGridViewCellStyle90.Format = "#,0.###############"
+        Me.QTY.DefaultCellStyle = DataGridViewCellStyle90
+        Me.QTY.HeaderText = "QUANTITY"
+        Me.QTY.MinimumWidth = 90
+        Me.QTY.Name = "QTY"
+        Me.QTY.Resizable = System.Windows.Forms.DataGridViewTriState.[True]
+        Me.QTY.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.QTY.Width = 90
+        '
+        'Price
+        '
+        Me.Price.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
+        DataGridViewCellStyle91.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        DataGridViewCellStyle91.Format = "C"
+        DataGridViewCellStyle91.NullValue = Nothing
+        Me.Price.DefaultCellStyle = DataGridViewCellStyle91
+        Me.Price.HeaderText = "PRICE"
+        Me.Price.MinimumWidth = 100
+        Me.Price.Name = "Price"
+        Me.Price.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        '
+        'DISC
+        '
+        Me.DISC.HeaderText = "DISC"
+        Me.DISC.MinimumWidth = 6
+        Me.DISC.Name = "DISC"
+        Me.DISC.ReadOnly = True
+        Me.DISC.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.DISC.Visible = False
+        '
+        'TOTAL
+        '
+        Me.TOTAL.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
+        DataGridViewCellStyle92.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        DataGridViewCellStyle92.Format = "C"
+        DataGridViewCellStyle92.NullValue = Nothing
+        Me.TOTAL.DefaultCellStyle = DataGridViewCellStyle92
+        Me.TOTAL.HeaderText = "TOTAL PRICE"
+        Me.TOTAL.MinimumWidth = 120
+        Me.TOTAL.Name = "TOTAL"
+        Me.TOTAL.ReadOnly = True
+        Me.TOTAL.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.TOTAL.Width = 120
+        '
+        'LessV
+        '
+        Me.LessV.HeaderText = "Less VAT"
+        Me.LessV.MinimumWidth = 6
+        Me.LessV.Name = "LessV"
+        Me.LessV.ReadOnly = True
+        Me.LessV.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.LessV.Visible = False
+        '
+        'VSales
+        '
+        Me.VSales.HeaderText = "VAT Sales"
+        Me.VSales.MinimumWidth = 6
+        Me.VSales.Name = "VSales"
+        Me.VSales.ReadOnly = True
+        Me.VSales.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.VSales.Visible = False
+        '
+        'DiscP
+        '
+        Me.DiscP.HeaderText = "Disc Price"
+        Me.DiscP.MinimumWidth = 6
+        Me.DiscP.Name = "DiscP"
+        Me.DiscP.ReadOnly = True
+        Me.DiscP.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.DiscP.Visible = False
+        '
+        'Cost
+        '
+        Me.Cost.HeaderText = "Cost"
+        Me.Cost.MinimumWidth = 6
+        Me.Cost.Name = "Cost"
+        Me.Cost.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.Cost.Visible = False
+        '
+        'Taxable
+        '
+        Me.Taxable.HeaderText = "Taxable"
+        Me.Taxable.MinimumWidth = 6
+        Me.Taxable.Name = "Taxable"
+        Me.Taxable.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.Taxable.Visible = False
+        '
+        'ItemID
+        '
+        Me.ItemID.HeaderText = "ItemID"
+        Me.ItemID.MinimumWidth = 6
+        Me.ItemID.Name = "ItemID"
+        Me.ItemID.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.ItemID.Visible = False
+        '
+        'FullPrice
+        '
+        Me.FullPrice.HeaderText = "FullPrice"
+        Me.FullPrice.MinimumWidth = 6
+        Me.FullPrice.Name = "FullPrice"
+        Me.FullPrice.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.FullPrice.Visible = False
+        '
+        'Description
+        '
+        Me.Description.HeaderText = "Description"
+        Me.Description.MinimumWidth = 6
+        Me.Description.Name = "Description"
+        Me.Description.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.Description.Visible = False
+        '
+        'Extended
+        '
+        Me.Extended.HeaderText = "Extended"
+        Me.Extended.MinimumWidth = 6
+        Me.Extended.Name = "Extended"
+        Me.Extended.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.Extended.Visible = False
+        '
+        'DiscAmount
+        '
+        Me.DiscAmount.HeaderText = "DiscAmount"
+        Me.DiscAmount.MinimumWidth = 6
+        Me.DiscAmount.Name = "DiscAmount"
+        Me.DiscAmount.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.DiscAmount.Visible = False
+        '
+        'OrderEntryID
+        '
+        Me.OrderEntryID.HeaderText = "OrderEntryID"
+        Me.OrderEntryID.MinimumWidth = 6
+        Me.OrderEntryID.Name = "OrderEntryID"
+        Me.OrderEntryID.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.OrderEntryID.Visible = False
+        '
+        'chkPickLoc
+        '
+        Me.chkPickLoc.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None
+        Me.chkPickLoc.HeaderText = "UP-STORE"
+        Me.chkPickLoc.MinimumWidth = 75
+        Me.chkPickLoc.Name = "chkPickLoc"
+        Me.chkPickLoc.Resizable = System.Windows.Forms.DataGridViewTriState.[True]
+        '
+        'CustPrep
+        '
+        Me.CustPrep.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None
+        DataGridViewCellStyle93.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        Me.CustPrep.DefaultCellStyle = DataGridViewCellStyle93
+        Me.CustPrep.HeaderText = "PREPARED"
+        Me.CustPrep.MinimumWidth = 6
+        Me.CustPrep.Name = "CustPrep"
+        Me.CustPrep.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.CustPrep.Width = 105
+        '
+        'LASTPURCHASEDPRICE
+        '
+        Me.LASTPURCHASEDPRICE.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None
+        DataGridViewCellStyle94.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
+        DataGridViewCellStyle94.Format = "C"
+        Me.LASTPURCHASEDPRICE.DefaultCellStyle = DataGridViewCellStyle94
+        Me.LASTPURCHASEDPRICE.HeaderText = "LAST PURCHASE PRICE"
+        Me.LASTPURCHASEDPRICE.MinimumWidth = 6
+        Me.LASTPURCHASEDPRICE.Name = "LASTPURCHASEDPRICE"
+        Me.LASTPURCHASEDPRICE.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
+        Me.LASTPURCHASEDPRICE.Width = 180
         '
         'Label4
         '
@@ -1712,212 +1916,6 @@ Partial Class frmItemLookUp
         Me.GroupBox1.Size = New System.Drawing.Size(1168, 11)
         Me.GroupBox1.TabIndex = 20
         Me.GroupBox1.TabStop = False
-        '
-        'Price
-        '
-        Me.Price.Name = "Price"
-        Me.Price.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
-        Me.Price.MinimumWidth = 100
-        Me.Price.Width = 100
-        Me.Price.HeaderText = "PRICE"
-        Me.Price.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        SelectedPriceStyle.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        SelectedPriceStyle.Format = "C"
-        SelectedPriceStyle.NullValue = Nothing
-        Me.Price.DefaultCellStyle = SelectedPriceStyle
-        '
-        'Cost
-        '
-        Me.Cost.Name = "Cost"
-        Me.Cost.Visible = False
-        Me.Cost.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.NotSet
-        Me.Cost.MinimumWidth = 6
-        Me.Cost.Width = 125
-        Me.Cost.HeaderText = "Cost"
-        Me.Cost.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.Cost.DefaultCellStyle = SelectedCostStyle
-        '
-        'Description
-        '
-        Me.Description.Name = "Description"
-        Me.Description.Visible = False
-        Me.Description.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.NotSet
-        Me.Description.MinimumWidth = 6
-        Me.Description.Width = 125
-        Me.Description.HeaderText = "Description"
-        Me.Description.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.Description.DefaultCellStyle = SelectedDescriptionStyle
-        '
-        'ItemCode
-        '
-        Me.ItemCode.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None
-        DataGridViewCellStyle19.Font = New System.Drawing.Font("Tahoma", 10.0!, System.Drawing.FontStyle.Bold)
-        Me.ItemCode.DefaultCellStyle = DataGridViewCellStyle19
-        Me.ItemCode.HeaderText = "ITEM CODE"
-        Me.ItemCode.MinimumWidth = 6
-        Me.ItemCode.Name = "ItemCode"
-        Me.ItemCode.ReadOnly = True
-        Me.ItemCode.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.ItemCode.Width = 110
-        '
-        'ItemName
-        '
-        Me.ItemName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill
-        Me.ItemName.HeaderText = "ITEM NAME"
-        Me.ItemName.MinimumWidth = 220
-        Me.ItemName.Name = "ItemName"
-        Me.ItemName.ReadOnly = True
-        Me.ItemName.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        '
-        'QTY
-        '
-        Me.QTY.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
-        DataGridViewCellStyle20.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        DataGridViewCellStyle20.Format = "#,0.###############"
-        Me.QTY.DefaultCellStyle = DataGridViewCellStyle20
-        Me.QTY.HeaderText = "QUANTITY"
-        Me.QTY.MinimumWidth = 90
-        Me.QTY.Name = "QTY"
-        Me.QTY.Resizable = System.Windows.Forms.DataGridViewTriState.[True]
-        Me.QTY.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        '
-        'DISC
-        '
-        Me.DISC.HeaderText = "DISC"
-        Me.DISC.MinimumWidth = 6
-        Me.DISC.Name = "DISC"
-        Me.DISC.ReadOnly = True
-        Me.DISC.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.DISC.Visible = False
-        Me.DISC.Width = 70
-        '
-        'TOTAL
-        '
-        Me.TOTAL.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCells
-        DataGridViewCellStyle21.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        DataGridViewCellStyle21.Format = "C"
-        DataGridViewCellStyle21.NullValue = Nothing
-        Me.TOTAL.DefaultCellStyle = DataGridViewCellStyle21
-        Me.TOTAL.HeaderText = "TOTAL PRICE"
-        Me.TOTAL.MinimumWidth = 120
-        Me.TOTAL.Name = "TOTAL"
-        Me.TOTAL.ReadOnly = True
-        Me.TOTAL.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        '
-        'LessV
-        '
-        Me.LessV.HeaderText = "Less VAT"
-        Me.LessV.MinimumWidth = 6
-        Me.LessV.Name = "LessV"
-        Me.LessV.ReadOnly = True
-        Me.LessV.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.LessV.Visible = False
-        Me.LessV.Width = 125
-        '
-        'VSales
-        '
-        Me.VSales.HeaderText = "VAT Sales"
-        Me.VSales.MinimumWidth = 6
-        Me.VSales.Name = "VSales"
-        Me.VSales.ReadOnly = True
-        Me.VSales.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.VSales.Visible = False
-        Me.VSales.Width = 125
-        '
-        'DiscP
-        '
-        Me.DiscP.HeaderText = "Disc Price"
-        Me.DiscP.MinimumWidth = 6
-        Me.DiscP.Name = "DiscP"
-        Me.DiscP.ReadOnly = True
-        Me.DiscP.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.DiscP.Visible = False
-        Me.DiscP.Width = 125
-        '
-        'Taxable
-        '
-        Me.Taxable.HeaderText = "Taxable"
-        Me.Taxable.MinimumWidth = 6
-        Me.Taxable.Name = "Taxable"
-        Me.Taxable.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.Taxable.Visible = False
-        Me.Taxable.Width = 125
-        '
-        'ItemID
-        '
-        Me.ItemID.HeaderText = "ItemID"
-        Me.ItemID.MinimumWidth = 6
-        Me.ItemID.Name = "ItemID"
-        Me.ItemID.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.ItemID.Visible = False
-        Me.ItemID.Width = 125
-        '
-        'FullPrice
-        '
-        Me.FullPrice.HeaderText = "FullPrice"
-        Me.FullPrice.MinimumWidth = 6
-        Me.FullPrice.Name = "FullPrice"
-        Me.FullPrice.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.FullPrice.Visible = False
-        Me.FullPrice.Width = 125
-        '
-        'Extended
-        '
-        Me.Extended.HeaderText = "Extended"
-        Me.Extended.MinimumWidth = 6
-        Me.Extended.Name = "Extended"
-        Me.Extended.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.Extended.Visible = False
-        Me.Extended.Width = 125
-        '
-        'DiscAmount
-        '
-        Me.DiscAmount.HeaderText = "DiscAmount"
-        Me.DiscAmount.MinimumWidth = 6
-        Me.DiscAmount.Name = "DiscAmount"
-        Me.DiscAmount.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.DiscAmount.Visible = False
-        Me.DiscAmount.Width = 125
-        '
-        'OrderEntryID
-        '
-        Me.OrderEntryID.HeaderText = "OrderEntryID"
-        Me.OrderEntryID.MinimumWidth = 6
-        Me.OrderEntryID.Name = "OrderEntryID"
-        Me.OrderEntryID.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.OrderEntryID.Visible = False
-        Me.OrderEntryID.Width = 90
-        '
-        'chkPickLoc
-        '
-        Me.chkPickLoc.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None
-        Me.chkPickLoc.HeaderText = "UP-STORE"
-        Me.chkPickLoc.MinimumWidth = 75
-        Me.chkPickLoc.Name = "chkPickLoc"
-        Me.chkPickLoc.Resizable = System.Windows.Forms.DataGridViewTriState.[True]
-        '
-        'CustPrep
-        '
-        Me.CustPrep.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None
-        DataGridViewCellStyle22.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        Me.CustPrep.DefaultCellStyle = DataGridViewCellStyle22
-        Me.CustPrep.HeaderText = "PREPARED"
-        Me.CustPrep.MinimumWidth = 6
-        Me.CustPrep.Name = "CustPrep"
-        Me.CustPrep.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.CustPrep.Width = 105
-        '
-        'LASTPURCHASEDPRICE
-        '
-        Me.LASTPURCHASEDPRICE.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None
-        DataGridViewCellStyle23.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight
-        DataGridViewCellStyle23.Format = "C"
-        Me.LASTPURCHASEDPRICE.DefaultCellStyle = DataGridViewCellStyle23
-        Me.LASTPURCHASEDPRICE.HeaderText = "LAST PURCHASE PRICE"
-        Me.LASTPURCHASEDPRICE.MinimumWidth = 6
-        Me.LASTPURCHASEDPRICE.Name = "LASTPURCHASEDPRICE"
-        Me.LASTPURCHASEDPRICE.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable
-        Me.LASTPURCHASEDPRICE.Width = 180
         '
         'Update_Timer
         '
@@ -1990,6 +1988,7 @@ Partial Class frmItemLookUp
     Friend WithEvents grpWithholding As System.Windows.Forms.GroupBox
     Friend WithEvents withholdingLayout As System.Windows.Forms.TableLayoutPanel
     Friend WithEvents lblWithholdingBasis As System.Windows.Forms.Label
+    Friend WithEvents lblWithholdingDue As System.Windows.Forms.Label
     Friend WithEvents lblWithholding1 As System.Windows.Forms.Label
     Friend WithEvents lblWithholding2 As System.Windows.Forms.Label
     Friend WithEvents lblWithholding5 As System.Windows.Forms.Label

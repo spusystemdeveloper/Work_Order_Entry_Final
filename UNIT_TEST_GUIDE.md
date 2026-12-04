@@ -874,6 +874,12 @@ including every enabled-rate combination and a customer switch back to all
 rates, plus both Release builds, Debug, 106 unit, 28 checkbox and 875 existing
 small-screen checks. Calculations and query/cache rules are unchanged.
 
+November 26: the strip also shows `lblWithholdingDue` ("Est. <Payment> Due"),
+from the shared `WorkOrderWithholdingReference.EstimatedDue` used by the print.
+ItemWithholding_LocalDB_Test.ps1 checks the generic "Est. Due" with no payment, follows
+CHARGE/CASH, matches Total less nonzero suggestions and leaves totals unchanged;
+its UI-*.png captures now select CHARGE so the line is visible.
+
 Confirmed RMS customer mapping (CustomCaption.Style identifies each caption):
 
 | Rate | Customer property | Required value | Caption style / caption |

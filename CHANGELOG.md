@@ -4,6 +4,43 @@ All notable changes to the **Work Order Entry** application are documented in th
 
 ## [Unreleased] - 2026-10-17
 
+### November 26 — frmItemLookUp Designer would not open
+
+- Visual Studio's designer refused to load frmItemLookUp: "Duplicate component
+  name 'Price'/'Cost'/'Description'" and "Provided column already belongs to the
+  DataGridView control". The lookup grid's `lookupPRICE`, `lookupCOST` and
+  `lookupDESCRIPTION` columns had `.Name` "PRICE", "COST" and "DESCRIPTION",
+  which clash (case-insensitively) with the selected-items grid's `Price`,
+  `Cost` and `Description` columns. Renamed those three `.Name` values to match
+  their fields. `DataPropertyName` binding is unchanged; no code or test looks
+  these lookup columns up by name (they are read by index), and the selected
+  grid's "Price"/"Cost"/"Description" names are unchanged.
+- Debug and Release/x86 builds, 162 unit tests, ItemWithholding (146) and
+  RecallFormatting (28) checks passed. A build/test step rewrote the Debug EXE
+  config; it was restored byte-for-byte from the pre-build backup.
+
+### November 26 — Est. Due on the V8 Work Order screen
+
+- The Suggested W/Tax strip now shows the same "Est. <Payment> Due" line the
+  printed Work Order shows (for example `Est. Charge Due: 1,692.00`), bold and
+  right-aligned beside the VAT-exclusive basis line. It is the displayed order
+  Total less the nonzero suggested W/Tax amounts, and refreshes when the
+  payment type or Total changes. Before a payment type is chosen the screen
+  shows a generic "Est. Due: …" (follow-up after the user could not see the
+  line with no payment selected); the print still adds the line only for CASH,
+  CHARGE, DEBIT CARD or CREDIT CARD. Hidden when no suggestion is nonzero.
+- The print and the screen now call one shared `EstimatedDue` helper, so the
+  two cannot drift; printed text is unchanged. Display only: totals, VAT,
+  saves and RMS tenders are untouched.
+- Checks: Debug and Release/x86 builds of `Work Order Entry.sln`, 162 unit
+  tests and ItemWithholding_LocalDB_Test.ps1 (146 checks, including 4 new
+  Est. Due checks and the existing printed-text checks) passed; Debug EXE config
+  hash unchanged. OrderProcessingQueueing.sln (not changed) could not build on
+  this PC: the .NET Framework 4.0 targeting pack is missing (MSB3644).
+  WithholdingSuggestions_LocalDB_UI_Test.ps1 already fails on master at its
+  first rate check (it predates item markers); not caused by this change.
+  Live store screens were not tested.
+
 ### November 24 — Malabon 2% services W/Tax markers (live data, no code change)
 
 - Malabon V4 Work Order 9828 (`SBD_MNL_RDC_DB`, customer 68 SATURN, 1% and 2%

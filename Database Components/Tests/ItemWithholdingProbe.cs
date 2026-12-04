@@ -144,6 +144,14 @@ INSERT dbo.OrderEntry VALUES(100,1,1120,1),(100,2,560,1),(101,1,1120,1),(101,2,5
             form.GetType().GetMethod("UpdateAmt").Invoke(form, null); Refresh();
             Check(Text("txtSub") == "1,500.00" && Text("txtVat") == "180.00" && Text("txtTotal") == "1,680.00", "Actual UpdateAmt preserves taxable subtotal/VAT/total");
             Check(Text("lblWithholding1") == "1%: 10.00" && Text("lblWithholding2") == "2%: 10.00" && Text("lblWithholding5") == "5%: 75.00", "Actual UI uses item notes and matches print amounts");
+            var payment = (ComboBox)Control("cboPayment"); payment.SelectedIndex = -1; Refresh();
+            Check(Control("lblWithholdingDue").Visible && Text("lblWithholdingDue") == "Est. Due: 1,585.00", "Generic Est. Due shown before a payment type is selected");
+            payment.SelectedItem = "CHARGE";
+            Check(Control("lblWithholdingDue").Visible && Text("lblWithholdingDue") == "Est. Charge Due: 1,585.00", "Payment change refreshes Est. Charge Due as total less nonzero suggestions");
+            payment.SelectedItem = "CASH";
+            Check(Text("lblWithholdingDue") == "Est. Cash Due: 1,585.00", "Est. Due label follows payment type like the print");
+            Check(Text("txtSub") == "1,500.00" && Text("txtVat") == "180.00" && Text("txtTotal") == "1,680.00", "Est. Due leaves order totals unchanged");
+            payment.SelectedIndex = -1;
             Sql(cx, "UPDATE dbo.Item SET Notes=N'[WTAX:EWT15]' WHERE ID=2"); Refresh();
             Check(Text("lblWithholding2") == "2%: 0.00" && Text("lblWithholding15") == "15%: 75.00", "Marker edits with unchanged subtotal refresh without stale per-item cache");
             Check(!Control("lblWithholding2").Visible && Control("lblWithholding15").Visible && ((TableLayoutPanel)Control("withholdingLayout")).GetColumn(Control("lblWithholding15")) == 2, "Zero service amount hides and nonzero 15 percent packs left");
@@ -176,6 +184,7 @@ INSERT dbo.OrderEntry VALUES(100,1,1120,1),(100,2,560,1),(101,1,1120,1),(101,2,5
             form.GetType().GetMethod("UpdateAmt").Invoke(form, null); Refresh();
             Sql(cx, "UPDATE dbo.Customer SET CustomNumber3=1,CustomNumber4=2,CustomNumber5=5,CustomText2=N'15' WHERE ID=1");
             Set("iCusID", 0); Refresh(); Set("iCusID", 1); Refresh();
+            ((ComboBox)Control("cboPayment")).SelectedItem = "CHARGE"; // Capture the Est. Due line too.
             foreach (int width in new[] { 1212, 1446, 1766 })
             { host.ClientSize = new Size(width, footerHeight); Refresh(); host.PerformLayout(); footer.PerformLayout(); using (var bitmap = new Bitmap(footer.Width, footer.Height)) { footer.DrawToBitmap(bitmap, new Rectangle(Point.Empty, bitmap.Size)); bitmap.Save(Path.Combine(output, "UI-" + width + ".png")); } Check(Control("grpWithholding").Bottom < Control("GroupBox2").Top, "Reference remains above totals at width " + width); }
             Render(output, "MixedCash", mixed, "1500.00", "180.00", "1680.00", "Work Order", 2);
