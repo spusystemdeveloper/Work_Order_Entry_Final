@@ -4,6 +4,29 @@ All notable changes to the **Work Order Entry** application are documented in th
 
 ## [Unreleased] - 2026-10-17
 
+### December 21 — HO Work Order 19251 -> 19244 renumber & identity reseed
+
+- Read-only audit of `HO_PO_DB` on `172.16.4.50` (`WIN-2847UGJBAV4`) found the
+  `19243 -> 19251` jump: `19244`–`19250` left no records anywhere, which fits
+  rolled-back save attempts. The latest 50 sales were correctly linked, so the
+  October 14 transaction-23266 mislink has not recurred.
+- Added [Renumber_HO_WO_19251_to_19244.sql](Database%20Components/Recovery/Renumber_HO_WO_19251_to_19244.sql),
+  [Verify_HO_WO_19244.sql](Database%20Components/Recovery/Verify_HO_WO_19244.sql)
+  and [HO_Renumber19251_LocalDB_Test.ps1](Database%20Components/Tests/HO_Renumber19251_LocalDB_Test.ps1)
+  (46 disposable LocalDB checks passed at compatibility 100). The script allows
+  exactly three 2025 `InventoryTransferLog` purchase-order rows that share the
+  numbers 19244/19251, leaves them unchanged, and rejects any other match.
+- With user authorization, after a verified copy-only checksum backup
+  (`backup_set_id = 6211`) and a passing `@Commit = 0` rehearsal, committed
+  `19251 -> 19244` and reseeded `dbo.[Order]` to `19244` (next allocation `19245`).
+  Idle Store Operations / .NET / SSMS sessions stayed connected at the user's
+  instruction. Verification confirmed lines `62746`/`62747`, queue `46269`,
+  approvals `846`/`847`, 9 history rows, 3 item-log rows, unchanged item
+  quantities and all 13 reviewed triggers. Details in
+  [INCIDENT_2026-12-21_HO_WO_19251_TO_19244.md](Database%20Components/Recovery/INCIDENT_2026-12-21_HO_WO_19251_TO_19244.md).
+- Application source and business logic unchanged; solutions were not rebuilt
+  (SQL recovery only). Pending: HO client recall of 19244, next order = 19245,
+  and the client-side cause of the failed saves.
 ### November 26 — frmItemLookUp Designer would not open
 
 - Visual Studio's designer refused to load frmItemLookUp: "Duplicate component
